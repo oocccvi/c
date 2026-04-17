@@ -1,0 +1,151 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95ec0573d2cf3084b884a94731cb1815, type: 3}
+  m_Name: DefaultMapConfig
+  m_EditorClassIdentifier: 
+  width: 4096
+  height: 4096
+  chunkSize: 64
+  seed: 123456
+  macroNoiseScale: 512
+  warpStrength: 1.5
+  noiseScale: 128
+  warpScale: 45
+  octaves: 6
+  persistence: 0.5
+  lacunarity: 2
+  seaLevel: 0.35
+  edgeFadePercentage: 0.1
+  islandSizeFactor: 0.5
+  falloffPower: 2
+  islandDistortion: 45
+  islandFrequency: 80
+  enableSmallIslands: 1
+  smallIslandScale: 150
+  smallIslandThreshold: 0.65
+  smallIslandStrength: 0.1
+  enableDetailMountains: 1
+  mountainScale: 60
+  mountainDensity: 0.45
+  mountainAddHeight: 0.3
+  mountainHeight: 6
+  enableMountainSplitting: 1
+  mountainSplitProbability: 0.4
+  mountainSplitWidthMin: 0.1
+  mountainSplitWidthMax: 0.4
+  mountainSplitNoiseScale: 40
+  moistureScale: 50
+  temperatureScale: 60
+  tempMacroWeight: 0.4
+  tempDetailWeight: 0.2
+  tempMacroScale: 200
+  tempWarpScale: 150
+  tempWarpStrength: 30
+  tempAltitudeThreshold: 0.5
+  tempMaxCooling: 0.5
+  deepWaterLevel: 0.2
+  sandLevel: 0.38
+  forestLevel: 0.55
+  swampLevel: 0.8
+  mountainLevel: 0.75
+  snowLevel: 0.85
+  swampCount: 15
+  swampMinRadius: 20
+  swampMaxRadius: 60
+  desertCount: 3
+  desertMinRadius: 50
+  desertMaxRadius: 200
+  lakeCount: 20
+  lakeMinRadius: 25
+  lakeMaxRadius: 100
+  riverCount: 50
+  riverMinLength: 60
+  riverMaxLength: 500
+  riverCarveRadius: 3
+  shallowWaterSpreadMin: 2
+  shallowWaterSpreadMax: 32
+  shallowWaterMacroNoiseScale: 150
+  shallowWaterFluctuation: 5
+  shallowWaterNoiseScale: 20
+  spawnAreaRadius: 25
+  blendFalloff: 0.7
+  speedModShallowWater: 0.5
+  speedModSand: 0.8
+  speedModForest: 0.8
+  speedModSwamp: 0.5
+  speedModSnow: 0.7
+  speedModDesert: 0.6
+  terrainMaterial: {fileID: 0}
+  forestDensityFactor: 0.8
+  mountainDensityFactor: 1
+  treeClumping: 0.6
+  colorDeepWater: {r: 0.05, g: 0.1, b: 0.4, a: 1}
+  colorWater: {r: 0.15, g: 0.35, b: 0.8, a: 1}
+  colorSand: {r: 0.88, g: 0.82, b: 0.55, a: 1}
+  colorGrass: {r: 0.14901961, g: 0.34901962, b: 0.10196079, a: 1}
+  colorForest: {r: 0.15, g: 0.35, b: 0.1, a: 1}
+  colorSwamp: {r: 0.29343924, g: 0.09803922, b: 0.29803923, a: 1}
+  colorMountain: {r: 0.4, g: 0.4, b: 0.4, a: 1}
+  colorSnow: {r: 0.95, g: 0.95, b: 1, a: 1}
+  colorDesert: {r: 0.8805031, g: 0.75471693, b: 0.44025144, a: 1}
+  colorRiver: {r: 0.2, g: 0.5, b: 0.9, a: 1}
+  colorLake: {r: 0.1, g: 0.6, b: 0.7, a: 1}
+  colorCliff: {r: 0.3, g: 0.3, b: 0.3, a: 1}
+  polarThreshold: 0.7
+  heightMultiplier: 5
+  mountainThreshold: 0.6
+  safeRadius: 25
+  blendRadius: 15
+  riverScale: 40
+  riverWidth: 0.04
+  lakeThreshold: 0.15
+  swampTreeDensity: 0.3
+  swampProbability: 0.1
+  forestDensity: 0.5
+  terrainNoiseTexture: {fileID: 2800000, guid: b5f1d906c912be340a79eb59516bfb34, type: 3}
+  terrainNoiseTileSize: 64
+  terrainNoiseSpeed: {x: 0.001, y: 0.003}
+  terrainNoiseStrength: 1
+  terrainNoiseContrast: 1.2
+  terrainColorSteps: 8
+  ironConfig:
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+    clusterCount: 100
+    clusterSize: 100
+  goldConfig:
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+    clusterCount: 100
+    clusterSize: 100
+  stoneConfig:
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+    clusterCount: 100
+    clusterSize: 100
+  coalConfig:
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+    clusterCount: 100
+    clusterSize: 100
+  copperConfig:
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+    clusterCount: 100
+    clusterSize: 100
+  rockSaltConfig:
+    mesh: {fileID: 0}
+    material: {fileID: 0}
+    clusterCount: 100
+    clusterSize: 100
+  vegetationDatabase: {fileID: 11400000, guid: 34d294f2518de6947bbe1b766fcb4449, type: 2}
+  ecologicalConfig: {fileID: 11400000, guid: ee1237a3d3d5d484baf9d73287a7b21a, type: 2}
